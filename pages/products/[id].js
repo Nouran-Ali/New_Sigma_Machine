@@ -75,7 +75,11 @@ const Product = () => {
   // const refCode = `[Ref: WEB-${Date.now().toString().slice(-4)}]`;
 
   const refCode = `[Ref: WEB-${Date.now().toString().slice(-4)}]`;
-  const productName = language === "en" ? product?.name : product?.nameAr;
+  const productName = (
+    language === "en"
+      ? product?.name || product?.nameAr
+      : product?.nameAr || product?.name
+  )?.trim();
   const message = language === "en"
     ? `Hello, I am inquiring about (${productName}) from your website.`
     : `مرحباً، أود الاستفسار عن المنتج (${productName}) المعروض على موقعكم الإلكتروني.`;
@@ -284,28 +288,26 @@ const Product = () => {
                     <p className="mx-4">{t("Email us")}</p>
                   </a>
                 </div> */}
-                <div className={`flex bg-green-500 hover:bg-green-600 text-white rounded-2xl mt-5 text-xl ${language === "en" ? "" : ""} z-50`}>
-                  <a
-                    // href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent(
-                    //   `${refCode} ${language === "en" ? message : messageAr} ( ${language === "en" ? product?.name : product?.nameAr} )`
-                    // )}`}
-                    href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent(fullText)}`}
-                    onClick={() => {
-                      // إرسال إحصائية للنظام أو Analytics
-                      console.log("Customer clicked WhatsApp link from website");
-                    }}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center text-white p-3 max-lg:p-2 rounded-full  transition-colors duration-300"
-                  >
-                    <img
-                      src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
-                      alt="WhatsApp"
-                      className="w-8 h-8"
-                    />
-                    <span className="mx-4">{t("Chat with us")}</span>
-                  </a>
-                </div>
+                {productName && (
+                  <div className={`flex bg-green-500 hover:bg-green-600 text-white rounded-2xl mt-5 text-xl ${language === "en" ? "" : ""} z-50`}>
+                    <a
+                      href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent(fullText)}`}
+                      onClick={() => {
+                        console.log("Customer clicked WhatsApp link from website");
+                      }}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center text-white p-3 max-lg:p-2 rounded-full  transition-colors duration-300"
+                    >
+                      <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                        alt="WhatsApp"
+                        className="w-8 h-8"
+                      />
+                      <span className="mx-4">{t("Chat with us")}</span>
+                    </a>
+                  </div>
+                )}
               </div>
             </div>
           </div>
