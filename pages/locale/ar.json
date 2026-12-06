@@ -237,5 +237,10 @@
   "Programs": "البرامج",
   "Coming Soon": "قريبا...",
   "Machine Manuals & Spare Parts": "أدلة تشغيل الماكينات وقطع الغيار",
-  "Address": "العنوان"
+  "Address": "العنوان",
+  "5-Axis CNC Foam Milling Router Machine": "ماكينة راوتر CNC لتشكيل الفوم بخمسة محاور",
+  "CNC Hot Wire Foam Cutting Machine": "ماكينة الهوت واير لقص الفوم ",
+  "CNC Waterjet Cutting Machine": "ماكينة القص بالماء (واتر جيت) ",
+  "Sliding Table Panel Saw Machine": "ماكينة المقطع (منشار صينية) ",
+  "Automatic Edge Banding Machine": "ماكينة لزق شريط الحواف "
 }

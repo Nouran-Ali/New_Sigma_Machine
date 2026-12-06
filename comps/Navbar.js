@@ -1239,6 +1239,47 @@ function Navbar() {
                           {t("shearing_machine")}
                         </Link>
                       </MenuItem>
+
+                      <MenuItem onClick={handleClose}>
+                        <Link
+                          href={`/products/25`}
+                          className="no-underline text-inherit"
+                        >
+                          {t("Automatic Edge Banding Machine")}
+                        </Link>
+                      </MenuItem>
+                      <MenuItem onClick={handleClose}>
+                        <Link
+                          href={`/products/26`}
+                          className="no-underline text-inherit"
+                        >
+                          {t("Sliding Table Panel Saw Machine")}
+                        </Link>
+                      </MenuItem>
+                      <MenuItem onClick={handleClose}>
+                        <Link
+                          href={`/products/27`}
+                          className="no-underline text-inherit"
+                        >
+                          {t("CNC Waterjet Cutting Machine")}
+                        </Link>
+                      </MenuItem>
+                      <MenuItem onClick={handleClose}>
+                        <Link
+                          href={`/products/28`}
+                          className="no-underline text-inherit"
+                        >
+                          {t("CNC Hot Wire Foam Cutting Machine")}
+                        </Link>
+                      </MenuItem>
+                      <MenuItem onClick={handleClose}>
+                        <Link
+                          href={`/products/29`}
+                          className="no-underline text-inherit"
+                        >
+                          {t("5-Axis CNC Foam Milling Router Machine")}
+                        </Link>
+                      </MenuItem>
                     </Menu>
                   </div>
                 ) : title == "Spare Parts" ? (

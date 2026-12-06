@@ -5341,6 +5341,737 @@ Available in Hydraulic Guillotine Shearing and Hydraulic Swing Beam Shearing typ
     MetaDescription: "High-performance NC hydraulic shearing machine for precise and fast sheet metal cutting, suitable for industrial workshops.",
     Keywords: "NC press brake, shearing machine, hydraulic cutting",
     SEOContent: ""
+  },
+  {
+    id: 25,
+    name: "Automatic Edge Banding Machine",
+    nameAr: "ماكينة لزق شريط الحواف – Edge Banding Machine",
+    image: "/products/edge-banding-machine.png",
+    image_small: "/products/edge-banding-machine.png",
+    slug: "automatic-edge-banding-machine",
+    title: "Automatic Edge Banding Machine",
+    titleAr: "ماكينة لزق شريط الحواف – Edge Banding Machine",
+    desc: "High-precision automatic edge banding machine for seamless finishing of MDF, plywood, and wood panels.",
+    descAr: "ماكينة لزق شريط أوتوماتيكية عالية الدقة لتشطيب حواف ألواح الخشب و الـ MDF والكونتر باحترافية عالية.",
+
+    overview: `
+High-Precision Edge Finishing for Modern Woodworking & Furniture Production
+
+The Automatic Edge Banding Machine is engineered to apply, trim, scrape, and buff edge bands onto wooden panels with superior adhesion and a flawless finish.
+Equipped with an industrial heavy-duty frame, smart PLC touchscreen control, and multi-stage processing units, it ensures high-speed, continuous production for furniture factories and woodworking workshops.
+`,
+    overviewAr: `
+نظرة عامة
+
+ماكينة لزق شريط أوتوماتيكية مصممة لتثبيت وقص وتنعيم وتلميع شريط الحواف على الألواح الخشبية بأعلى جودة التصاق وتشطيب مثالي.
+مزودة بهيكل صناعي ثقيل، شاشة تحكم ذكية PLC، ووحدات معالجة متكاملة لضمان سرعة إنتاجية عالية وتشغيل مستمر لمصانع الأثاث وورش النجارة.
+`,
+
+    details: {
+      keyFeatures: [
+        {
+          title: "Integrated Multi-Stage Processing",
+          titleAr: "وحدات معالجة متكاملة",
+          points: [
+            "Pre-milling unit (optional) for smooth panel edges",
+            "High-efficiency gluing & pressing unit",
+            "Front and rear end cutting unit",
+            "Rough & fine trimming units",
+            "Corner rounding & edge scraping units",
+            "Double-wheel buffing/polishing unit"
+          ],
+          pointsAr: [
+            "وحدة تفريز مسبق (Pre-milling) لتسوية حافة اللوح",
+            "وحدة غراء وكبس عالية الكفاءة",
+            "وحدة قص أمامي وخلفي (End Cutting)",
+            "وحدات قشط خشن وناعم (Trimming)",
+            "وحدة تدوير الزوايا (Corner Rounding) والكشط (Scraping)",
+            "وحدة تلميع مزدوجة (Buffing)"
+          ]
+        },
+        {
+          title: "Working Dimensions & Capacity",
+          titleAr: "سعة وأبعاد التشغيل",
+          points: [
+            "Panel thickness: 10 mm – 60 mm",
+            "Edge band thickness: 0.4 mm – 3 mm",
+            "Minimum panel width: ≥ 60 mm",
+            "Minimum panel length: ≥ 120 mm",
+            "Feeding speed: 12 – 23 m/min (Adjustable)"
+          ],
+          pointsAr: [
+            "سماكة اللوح: 10 مم – 60 مم",
+            "سماكة الشريط: 0.4 مم – 3 مم",
+            "أقل عرض للوح: 60 مم",
+            "أقل طول للوح: 120 مم",
+            "سرعة التغذية: 12 – 23 متر/دقيقة (قابلة للضبط)"
+          ]
+        },
+        {
+          title: "Compatible Edge Band Materials",
+          titleAr: "أنواع الشرائط المتوافقة",
+          points: [
+            "PVC & ABS edge bands",
+            "Melamine & Acrylic strips",
+            "Solid wood veneer strips"
+          ],
+          pointsAr: [
+            "شرائط PVC و ABS",
+            "شرائط الميلامين والأكريليك",
+            "شرائط قشرة الخشب الطبيعي"
+          ]
+        },
+        {
+          title: "Smart Control & Heating System",
+          titleAr: "نظام التحكم والتسخين الذكي",
+          points: [
+            "User-friendly PLC touchscreen interface",
+            "Fast-heating Teflon-coated glue pot (EVA / PUR compatible)",
+            "Automatic standby temperature control to prevent glue burning"
+          ],
+          pointsAr: [
+            "شاشة تحكم لمس PLC سهلة الاستخدام",
+            "حوض غراء مطلي بالتيفلون سريع التسخين (متوافق مع غراء EVA و PUR)",
+            "نظام خفض الحرارة التلقائي أثناء التوقف لمنع احتراق الغراء"
+          ]
+        },
+        {
+          title: "Heavy-Duty Conveyor & Frame",
+          titleAr: "ناقل حركة وهيكل قوي",
+          points: [
+            "High-precision chain conveyor with wear-resistant pads",
+            "Upper pressure beam with double-row rubber rollers",
+            "Vibration-free welded steel body"
+          ],
+          pointsAr: [
+            "سير جنزير عالي الدقة مع وسادات مقاومة للتآكل",
+            "عارضة ضغط علوية مزودة بصفين من البكرات المطاطية",
+            "هيكل فولاذي ملحوم خالٍ من الاهتزازات"
+          ]
+        }
+      ],
+
+      applications: [
+        {
+          category: "Modular & Home Furniture",
+          categoryAr: "الأثاث المنزلي والمودرن",
+          items: ["Wardrobes", "Cabinets", "Tables", "Shelving units"],
+          itemsAr: ["دواليب الملابس", "خزائن", "طاولات", "وحدات أرفف"]
+        },
+        {
+          category: "Kitchen & Bathroom Cabinets",
+          categoryAr: "المطابخ ووحدات الحمام",
+          items: ["Moisture-resistant cabinet doors", "Carcass panels"],
+          itemsAr: ["ضلف مطابخ مقاومة للرطوبة", "ألواح هياكل المطابخ"]
+        },
+        {
+          category: "Office & Commercial Furniture",
+          categoryAr: "الأثاث المكتبي والتجاري",
+          items: ["Desks", "Workstations", "Display stands"],
+          itemsAr: ["مكاتب", "محطات عمل", "ستاندات عرض"]
+        },
+        {
+          category: "Panel Processing",
+          categoryAr: "تجهيز الألواح الخشبية",
+          items: ["MDF", "Particle board (Chipboard)", "Plywood", "Blockboard"],
+          itemsAr: ["ألواح MDF", "الخشب الحبيبي", "الكونتر", "الأبلكاش"]
+        }
+      ],
+
+      advantages: [
+        "Clean, zero-glue-line finish",
+        "High feeding speed for mass production",
+        "Easy operation with minimal training",
+        "Durable industrial components",
+        "Consistent trimming and corner rounding quality"
+      ],
+      advantagesAr: [
+        "تشطيب نظيف بدون أثر لخط الغراء",
+        "سرعة تغذية عالية للإنتاج الكمي",
+        "سهولة التشغيل والضبط",
+        "مكونات صناعية عالية التحمل",
+        "دقة وثبات في القشط وتدوير الزوايا"
+      ]
+    },
+
+    TitleTag: "Automatic Edge Banding Machine | High-Precision Woodworking Machinery",
+    MetaDescription: "Industrial automatic edge banding machine for PVC, ABS, and veneer edge finishing on MDF and plywood panels.",
+    Keywords: "edge banding machine, woodworking machinery, PVC edge bander, furniture production",
+    SEOContent: ""
+  },
+
+  {
+    id: 26,
+    name: "Sliding Table Panel Saw Machine",
+    nameAr: "ماكينة المقطع (منشار صينية) – Panel Saw Machine",
+    image: "/products/sliding-table-panel-saw.png",
+    image_small: "/products/sliding-table-panel-saw.png",
+    slug: "sliding-table-panel-saw-machine",
+    title: "Sliding Table Panel Saw",
+    titleAr: "ماكينة المقطع (منشار صينية) – Panel Saw Machine",
+    desc: "Heavy-duty sliding table panel saw with scoring blade for chip-free, high-precision wood sheet cutting.",
+    descAr: "ماكينة مقطع (منشار صينية) بعربة منزلقة وسلاح تخديد لقص الألواح الخشبية بدقة متناهية وبدون أي تكسير.",
+
+    overview: `
+Accurate, Chip-Free Panel Cutting for Woodworking Workshops
+
+The Sliding Table Panel Saw is designed for straight, angular, and bevel cutting of large wood panels and solid timber.
+Featuring a precision anodized aluminum sliding carriage, a main saw blade paired with a high-speed scoring blade, and a rigid cast-iron working table, it guarantees clean, splinter-free edges every time.
+`,
+    overviewAr: `
+نظرة عامة
+
+ماكينة المقطع (منشار الصينية) مصممة للقص المستقيم والمائل للألواح الخشبية الكبيرة والخشب الطبيعي بدقة عالية.
+تتميز بعربة ألمنيوم منزلقة فائقة الدقة، وسلاح قص رئيسي مع سلاح تخديد (Scoring) عالي السرعة لمنع تكسير القشرة أو الميلامين، مما يضمن حواف نظيفة ومثالية في كل مرة.
+`,
+
+    details: {
+      keyFeatures: [
+        {
+          title: "Precision Sliding Table",
+          titleAr: "عربة منزلقة فائقة الدقة",
+          points: [
+            "3200 mm anodized extruded aluminum sliding table (2800mm / 3800mm options)",
+            "Hardened steel guide bars for smooth, zero-play movement",
+            "Heavy-duty outrigger table with telescopic cross-cut fence"
+          ],
+          pointsAr: [
+            "عربة من الألمنيوم المؤكسد بطول 3200 مم (متوفر أطوال 2800 / 3800 مم)",
+            "قضبان توجيه من الفولاذ المقسى لحركة سلسة بدون أي فراغ",
+            "طاولة جانبية داعمة مع مسطرة قياس تلسكوبية"
+          ]
+        },
+        {
+          title: "Dual Blade System (Main + Scoring)",
+          titleAr: "نظام السلاح المزدوج (رئيسي + تخديد)",
+          points: [
+            "Main saw blade diameter: 300 mm – 400 mm (4000 / 5000 RPM)",
+            "Scoring blade diameter: 120 mm (8000 – 9000 RPM) for chip-free bottom cuts",
+            "Maximum cutting thickness: up to 100 mm at 90°"
+          ],
+          pointsAr: [
+            "قطر السلاح الرئيسي: 300 – 400 مم (بسرعة 4000 / 5000 لفة/دقيقة)",
+            "قطر سلاح التخديد: 120 مم (بسرعة 8000 – 9000 لفة/دقيقة) لمنع تكسير القشرة",
+            "أقصى سماكة قص: تصل إلى 100 مم بزاوية 90 درجة"
+          ]
+        },
+        {
+          title: "Tilting & Height Adjustment",
+          titleAr: "إمالة وضبط ارتفاع السلاح",
+          points: [
+            "Blade tilting angle: 0° to 45° for bevel cuts",
+            "Electric or manual lifting and tilting options",
+            "Digital angle readout (optional)"
+          ],
+          pointsAr: [
+            "زاوية إمالة السلاح من 0 إلى 45 درجة لقص الشطف والزوايا",
+            "تحكم كهربائي أو يدوي في رفع وإمالة السلاح",
+            "شاشة قراءة رقمية للزوايا (اختياري)"
+          ]
+        },
+        {
+          title: "Rigid Machine Structure & Dust Extraction",
+          titleAr: "هيكل متين ونظام شفط غبار",
+          points: [
+            "Heavy welded steel frame with cast-iron main table",
+            "Dual dust extraction ports (table base & overhead saw guard)",
+            "Micro-adjustable rip fence for exact parallel cuts"
+          ],
+          pointsAr: [
+            "هيكل فولاذي ثقيل مع طاولة عمل رئيسية من الحديد الزهر",
+            "مخرجين لشفط النشارة والغبار (سفلي وعلوي فوق السلاح)",
+            "مسطرة قص طولية (Rip Fence) مزودة بضبط دقيق"
+          ]
+        }
+      ],
+
+      applications: [
+        {
+          category: "Sheet & Board Cutting",
+          categoryAr: "تقطيع الألواح الخشبية",
+          items: ["Melamine-faced MDF", "Plywood", "Chipboard", "HPL & Laminate sheets"],
+          itemsAr: ["ألواح MDF ميلامين", "كونتر وأبلكاش", "خشب حبيبي", "ألواح HPL وفورمايكا"]
+        },
+        {
+          category: "Solid Wood & Plastics",
+          categoryAr: "الخشب الطبيعي والبلاستيك",
+          items: ["Hardwood & softwood planks", "Acrylic & PVC sheets", "Aluminum composite panels"],
+          itemsAr: ["ألواح الخشب الطبيعي", "ألواح الأكريليك والـ PVC", "ألواح الكلادينج"]
+        },
+        {
+          category: "Furniture & Carpentry",
+          categoryAr: "صناعة الأثاث والنجارة",
+          items: ["Cabinet boxes", "Doors", "Stair components", "Custom joinery"],
+          itemsAr: ["صناديق المطابخ والدواليب", "الأبواب", "السلالم الخشبية", "أعمال النجارة المخصصة"]
+        }
+      ],
+
+      advantages: [
+        "Zero chipping on laminated and veneered boards",
+        "High dimensional accuracy and squareness",
+        "Smooth and effortless sliding carriage operation",
+        "Low maintenance and long service life",
+        "Safe operation with overhead blade guard"
+      ],
+      advantagesAr: [
+        "قص نظيف تماماً بدون تكسير للقشرة أو الميلامين",
+        "دقة أبعاد عالية وزوايا قائمة مثالية",
+        "حركة انسيابية وسهلة للعربة المنزلقة",
+        "صيانة بسيطة وعمر افتراضي طويل",
+        "أمان عالٍ بفضل غطاء الحماية العلوي للسلاح"
+      ]
+    },
+
+    TitleTag: "Sliding Table Panel Saw Machine | Precision Wood Cutting Saw",
+    MetaDescription: "Heavy-duty sliding table panel saw with scoring blade for chip-free cutting of MDF, plywood, melamine, and solid wood.",
+    Keywords: "panel saw, sliding table saw, wood cutting machine, scoring saw, woodworking",
+    SEOContent: ""
+  },
+
+  {
+    id: 27,
+    name: "CNC Waterjet Cutting Machine",
+    nameAr: "ماكينة القص بالماء (واتر جيت) – CNC Waterjet",
+    image: "/products/cnc-waterjet-machine.png",
+    image_small: "/products/cnc-waterjet-machine.png",
+    slug: "cnc-waterjet-cutting-machine",
+    title: "CNC Waterjet Cutting Machine",
+    titleAr: "ماكينة القص بالماء (واتر جيت) – CNC Waterjet",
+    desc: "Ultra-high-pressure CNC abrasive waterjet cutting system for cold, precise cutting of metals, stone, glass, and composites.",
+    descAr: "ماكينة القص بالماء فائق الضغط CNC لقص المعادن والرخام والزجاج والمواد المركبة على البارد بدون أي تأثير حراري.",
+
+    overview: `
+Cold, Ultra-Precision Cutting for Virtually Any Material
+
+The CNC Waterjet Cutting Machine uses an ultra-high-pressure stream of water mixed with abrasive garnet to cut through thick metals, stone, glass, ceramics, and composites without generating heat.
+Because it is a cold-cutting process, there is no Heat-Affected Zone (HAZ), no material warping, and no toxic fumes—delivering smooth, ready-to-use edges with unmatched versatility.
+`,
+    overviewAr: `
+نظرة عامة
+
+تعتمد ماكينة الواتر جيت CNC على ضغط الماء الفائق الممزوج بمادة كاشطة (Garnet) لقص المعادن السميكة، الرخام، الجرانيت، الزجاج، السيراميك، والمواد المركبة بدقة متناهية وبدون أي حرارة.
+تتميز عملية القص على البارد بعدم حدوث أي تشوه حراري أو تغير في خصائص المادة، مما ينتج عنه حواف ناعمة جاهزة مباشرة دون الحاجة لعمليات تشطيب إضافية.
+`,
+
+    details: {
+      keyFeatures: [
+        {
+          title: "Ultra-High-Pressure Intensifier Pump",
+          titleAr: "مضخة ضغط فائق القوة",
+          points: [
+            "Operating pressure: 380 MPa – 420 MPa (55,000 – 60,000 PSI)",
+            "Reliable intensifier pump technology with long seal life",
+            "Stable pressure control for consistent kerf width"
+          ],
+          pointsAr: [
+            "ضغط تشغيل فائق: 380 – 420 ميجا باسكال (55,000 – 60,000 PSI)",
+            "تقنية مضخات Intensifier موثوقة بعمر طويل للأختام",
+            "ثبات في الضغط لضمان عرض قطع متساوٍ ودقيق"
+          ]
+        },
+        {
+          title: "Available Working Area Sizes",
+          titleAr: "مقاسات طاولة العمل المتوفرة",
+          points: [
+            "1500 mm × 3000 mm",
+            "2000 mm × 3000 mm",
+            "2000 mm × 4000 mm",
+            "2500 mm × 6000 mm (Custom sizes available)"
+          ],
+          pointsAr: [
+            "1500 مم × 3000 مم",
+            "2000 مم × 3000 مم",
+            "2000 مم × 4000 مم",
+            "2500 مم × 6000 مم (مع إمكانية تصنيع مقاسات خاصة)"
+          ]
+        },
+        {
+          title: "Cutting Capabilities & Precision",
+          titleAr: "قدرات ودقة القص",
+          points: [
+            "Cutting thickness: up to 150 mm – 200 mm (material dependent)",
+            "Positioning accuracy: ±0.05 mm",
+            "Repeatability: ±0.03 mm",
+            "Optional 5-Axis cutting head for bevel cutting & taper compensation"
+          ],
+          pointsAr: [
+            "سماكة قص تصل إلى 150 – 200 مم (حسب نوع الخامة)",
+            "دقة التموضع: ±0.05 مم",
+            "دقة التكرار: ±0.03 مم",
+            "خيار رأس قطع خماسي المحاور (5-Axis) لقص الشطف وتعويض الميلان"
+          ]
+        },
+        {
+          title: "Cold Cutting Process (Zero Heat Zone)",
+          titleAr: "قص على البارد بدون تأثير حراري",
+          points: [
+            "No Heat-Affected Zone (HAZ) or thermal distortion",
+            "Preserves structural integrity of tempered metals and alloys",
+            "Safe for reflective metals (copper, brass, aluminum) and laminated glass"
+          ],
+          pointsAr: [
+            "لا يسبب أي مناطق متأثرة بالحرارة أو انحناء للمعدن",
+            "يحافظ على الخصائص الميكانيكية للسبائك والمعادن المقساة",
+            "مثالي للمعادن العاكسة (النحاس، الألمنيوم) والزجاج المقوى"
+          ]
+        },
+        {
+          title: "Gantry Structure & CNC Control",
+          titleAr: "هيكل جسر صلب ونظام تحكم CNC",
+          points: [
+            "Heavy-duty bridge gantry isolated from the water catcher tank",
+            "Bellows protection for linear guides and ball screws against water & abrasive dust",
+            "Dedicated Waterjet CAD/CAM CNC controller with automatic abrasive feeder"
+          ],
+          pointsAr: [
+            "جسر حركة مستقل ومعزول عن حوض المياه لمنع الاهتزاز",
+            "حماية كاملة للينير جايد والبول سكرو من المياه والغبار الكاشط",
+            "نظام تحكم CNC متخصص مع وحدة تغذية أوتوماتيكية للرمل الكاشط (Garnet)"
+          ]
+        }
+      ],
+
+      applications: [
+        {
+          category: "Stone, Marble & Tile Art",
+          categoryAr: "الرخام والجرانيت والسيراميك",
+          items: ["Waterjet marble medallions", "Granite countertops", "Porcelain & ceramic inlays"],
+          itemsAr: ["سجاد ووتر جيت رخام", "كاونترات الجرانيت", "تطعيمات البورسلين والسيراميك"]
+        },
+        {
+          category: "Heavy & Reflective Metals",
+          categoryAr: "المعادن الثقيلة والعاكسة",
+          items: ["Stainless steel", "Carbon steel", "Titanium", "Aluminum", "Copper & Brass"],
+          itemsAr: ["ستانلس ستيل", "حديد كربوني", "تيتانيوم", "ألمنيوم", "نحاس وأصفر"]
+        },
+        {
+          category: "Glass & Composites",
+          categoryAr: "الزجاج والمواد المركبة",
+          items: ["Architectural glass", "Bulletproof glass", "Carbon fiber", "Fiberglass"],
+          itemsAr: ["الزجاج المعماري", "الزجاج المضاد للرصاص", "ألياف الكربون", "الفايبر جلاس"]
+        },
+        {
+          category: "Gaskets, Rubber & Foam",
+          categoryAr: "الجوانات والمطاط والفوم",
+          items: ["Industrial gaskets", "Dense rubber sheets", "Technical foams (pure water cutting)"],
+          itemsAr: ["جوانات صناعية", "ألواح المطاط", "الفوم الصناعي (قص بالماء النقي بدون رمل)"]
+        }
+      ],
+
+      advantages: [
+        "Cuts almost any material regardless of hardness or reflectivity",
+        "Zero thermal stress or hardening of cut edges",
+        "High edge smoothness requiring minimal secondary finishing",
+        "Eco-friendly process with no hazardous gases",
+        "High material utilization with tight nesting"
+      ],
+      advantagesAr: [
+        "تقص جميع الخامات تقريباً مهما كانت صلابتها أو انعكاسها",
+        "انعدام الإجهاد الحراري أو تصلب حواف القص",
+        "نعومة فائقة لحافة القص تغني عن التشطيب الإضافي",
+        "عملية صديقة للبيئة بدون انبعاث غازات ضارة",
+        "استغلال أمثل للخامات وتقليل الهدر"
+      ]
+    },
+
+    TitleTag: "CNC Waterjet Cutting Machine | Ultra-High Pressure Cold Cutting",
+    MetaDescription: "Industrial CNC abrasive waterjet cutting machine for precision cold cutting of metal, marble, granite, glass, and composites.",
+    Keywords: "CNC waterjet, waterjet cutting machine, marble waterjet, metal waterjet cutter",
+    SEOContent: ""
+  },
+
+  {
+    id: 28,
+    name: "CNC Hot Wire Foam Cutting Machine",
+    nameAr: "ماكينة الهوت واير لقص الفوم – CNC Hot Wire",
+    image: "/products/cnc-hot-wire-foam-machine.png",
+    image_small: "/products/cnc-hot-wire-foam-machine.png",
+    slug: "cnc-hot-wire-foam-cutting-machine",
+    title: "CNC Hot Wire Foam Cutter",
+    titleAr: "ماكينة الهوت واير لقص الفوم – CNC Hot Wire",
+    desc: "Precision CNC hot wire foam cutter for architectural moldings, 3D signage, packaging, and EPS/XPS block cutting.",
+    descAr: "ماكينة هوت واير CNC لقص الفوم بالسلك الساخن بدقة عالية لكرانيش الواجهات، الحروف البارزة، والتغليف من خامات EPS و XPS.",
+
+    overview: `
+Fast, Smooth & Accurate 2D/3D Foam Cutting
+
+The CNC Hot Wire Foam Cutting Machine uses a computer-controlled, electrically heated nichrome/titanium wire to vaporize and slice through EPS and XPS foam blocks with extreme smoothness.
+Equipped with synchronized multi-axis motion and a optional rotary turntable, it effortlessly produces intricate architectural cornices, 3D letters, signage, and custom packaging inserts.
+`,
+    overviewAr: `
+نظرة عامة
+
+تعتمد ماكينة الهوت واير CNC على سلك حراري (نيكل كروم / تيتانيوم) يتم التحكم في حرارته وحركته عبر الكمبيوتر لقص بلوكات الفوم (EPS / XPS) بنعومة ودقة فائقة.
+بفضل تزامن المحاور وإمكانية إضافة طاولة دوارة (Rotary Table)، تقوم الماكينة بإنتاج كرانيش الواجهات المعمارية، الحروف والمجسمات ثلاثية الأبعاد، وقوالب التغليف بأعلى سرعة وأقل تكلفة.
+`,
+
+    details: {
+      keyFeatures: [
+        {
+          title: "Large Working Volume",
+          titleAr: "مساحة عمل كبيرة لبلوكات الفوم",
+          points: [
+            "Standard cutting dimensions: 1300 mm × 2500 mm × 1300 mm",
+            "Large block models: 1500 mm × 3000 mm × 1500 mm",
+            "Custom gantry sizes available for full-size EPS blocks"
+          ],
+          pointsAr: [
+            "أبعاد القص القياسية: 1300 مم × 2500 مم × 1300 مم",
+            "موديلات البلوكات الكبيرة: 1500 مم × 3000 مم × 1500 مم",
+            "إمكانية تصنيع مقاسات مخصصة لاستيعاب بلوكات الفوم الكاملة"
+          ]
+        },
+        {
+          title: "Multi-Wire & Independent Axis Control",
+          titleAr: "إمكانية تعدد الأسلاك والتحكم المستقل",
+          points: [
+            "Supports multiple parallel cutting wires simultaneously for mass production",
+            "Independent 4-axis control (X1, X2, Y1, Y2) for tapered and conical shapes",
+            "Digital programmable wire temperature control"
+          ],
+          pointsAr: [
+            "إمكانية تركيب عدة أسلاك متوازية للقص المتزامن ومضاعفة الإنتاج",
+            "تحكم رباعي المحاور مستقل (X1, X2, Y1, Y2) لقص الأشكال المخروطية والمائلة",
+            "تحكم رقمي مبرمج في درجة حرارة السلك حسب كثافة الفوم"
+          ]
+        },
+        {
+          title: "Optional Rotary Turntable (5th Axis)",
+          titleAr: "طاولة دوارة اختيارية (محور خامس)",
+          points: [
+            "360° CNC rotary table for columns, balusters, domes, and 3D sculptures",
+            "Lathe-style turning and indexing capabilities"
+          ],
+          pointsAr: [
+            "طاولة دوارة 360 درجة لقص الأعمدة، البرامق، القباب، والمجسمات ثلاثية الأبعاد",
+            "إمكانية الخراطة والتقسيم الزاوي الدقيق"
+          ]
+        },
+        {
+          title: "Compatible Foam Materials",
+          titleAr: "أنواع الفوم المتوافقة",
+          points: [
+            "EPS (Expanded Polystyrene / Styrofoam)",
+            "XPS (Extruded Polystyrene)",
+            "EPP & EPE polyethylene foams"
+          ],
+          pointsAr: [
+            "فوم EPS (البوليسترين الممدد / الفوم الأبيض)",
+            "فوم XPS (البوليسترين المبثوق / الفوم الأزرق والوردي)",
+            "فوم EPP و EPE"
+          ]
+        },
+        {
+          title: "High-Precision Motion & Software",
+          titleAr: "حركة دقيقة وبرمجيات سهلة",
+          points: [
+            "High-torque stepper or servo motors with precision timing belts / ball screws",
+            "User-friendly CAD/CAM software accepting DXF, DWG, and PLT files",
+            "Automatic kerf compensation for exact fitment"
+          ],
+          pointsAr: [
+            "مواتير ستيبر أو سيرفو عالية العزم مع سيور توقيت دقيقة أو بول سكرو",
+            "برنامج تشغيل CAD/CAM سهل يدعم ملفات DXF و DWG و PLT",
+            "تعويض تلقائي لسماكة مسار السلك لضمان تطابق المقاسات"
+          ]
+        }
+      ],
+
+      applications: [
+        {
+          category: "Architectural Decoration & Facades",
+          categoryAr: "الديكورات المعمارية والواجهات",
+          items: ["Exterior cornices & moldings", "Columns & capitals", "Window frames & arches"],
+          itemsAr: ["كرانيش وحليات الواجهات الخارجية", "الأعمدة والتيجان", "إطارات الشبابيك والأقواس"]
+        },
+        {
+          category: "Signage & Advertising",
+          categoryAr: "الدعاية والإعلان واللافتات",
+          items: ["3D channel letters", "Logos & exhibition props", "Event & stage decorations"],
+          itemsAr: ["الحروف البارزة 3D", "الشعارات ومجسمات المعارض", "ديكورات الحفلات والمسارح"]
+        },
+        {
+          category: "Packaging & Insulation",
+          categoryAr: "التغليف والعزل الحراري",
+          items: ["Custom protective foam inserts", "Pipe insulation shells", "Roofing & wall insulation boards"],
+          itemsAr: ["حشوات التغليف المخصصة", "عوازل المواسير", "ألواح العزل الحراري للأسطح والجدران"]
+        },
+        {
+          category: "Lost-Foam Casting & Prototyping",
+          categoryAr: "السباكة والنماذج الأولية",
+          items: ["Foundry lost-foam patterns", "Aerospace & boat hull cores"],
+          itemsAr: ["نماذج السباكة (Lost-Foam)", "قوالب وهياكل القوارب والطائرات"]
+        }
+      ],
+
+      advantages: [
+        "Smooth, sealed cut surface with zero foam dust",
+        "Massive productivity boost when using multi-wire setup",
+        "Very low power consumption and operating cost",
+        "Lightweight, rigid aluminum gantry structure",
+        "Easy file import from AutoCAD and CorelDRAW"
+      ],
+      advantagesAr: [
+        "سطح قص أملس ومغلق بدون أي نشارة أو غبار فوم",
+        "إنتاجية مضاعفة عند استخدام نظام تعدد الأسلاك",
+        "استهلاك منخفض جداً للكهرباء وتكلفة تشغيل اقتصادية",
+        "هيكل ألمنيوم خفيف وصلب عالي الدقة",
+        "سهولة استيراد التصميمات من AutoCAD و CorelDRAW"
+      ]
+    },
+
+    TitleTag: "CNC Hot Wire Foam Cutting Machine | EPS & XPS 3D Foam Cutter",
+    MetaDescription: "Precision CNC hot wire foam cutting machine for architectural moldings, cornices, 3D signage, and EPS/XPS block cutting.",
+    Keywords: "hot wire foam cutter, CNC foam cutting machine, EPS cutter, architectural cornice machine",
+    SEOContent: ""
+  },
+
+  {
+    id: 29,
+    name: "5-Axis CNC Foam Milling Router Machine",
+    nameAr: "ماكينة راوتر 5 محاور للفوم – 5-Axis CNC Foam Router",
+    image: "/products/5-axis-cnc-foam-router.png",
+    image_small: "/products/5-axis-cnc-foam-router.png",
+    slug: "5-axis-cnc-foam-milling-router-machine",
+    title: "5-Axis CNC Foam Router",
+    titleAr: "ماكينة راوتر 5 محاور للفوم – 5-Axis CNC Foam Router",
+    desc: "High-speed 5-axis gantry CNC router engineered for complex 3D sculpting, large molds, statues, and composite patterns.",
+    descAr: "ماكينة راوتر CNC خماسية المحاور عالية السرعة مصممة لنحت المجسمات المعقدة ثلاثية الأبعاد، القوالب الكبيرة، التماثيل، وأسطمبات الفايبر جلاس.",
+
+    overview: `
+True 5-Axis Simultaneous Machining for Large-Scale 3D Models & Molds
+
+The 5-Axis CNC Foam Milling Router is built with an extra-high Z-axis bridge gantry and a continuous 360° rotating/tilting spindle head to machine complex undercuts and deep 3D contours in a single setup.
+Ideal for sculpting statues, yacht hulls, automotive clay/foam models, and architectural molds, it delivers unmatched speed, accuracy, and surface finish on foam, wood, and composites.
+`,
+    overviewAr: `
+نظرة عامة
+
+ماكينة راوتر CNC خماسية المحاور مصممة بجسر مرتفع (High Z-Axis) ورأس سبيندل دوار ومائل بزاوية مستمرة لتنفيذ التجاويف العميقة والانحناءات المعقدة في مرحلة واحدة.
+تُعد الخيار المثالي لنحت التماثيل، قوالب اليخوت والقوارب، نماذج السيارات، والأسطمبات المعمارية الكبيرة بدقة وسرعة فائقة على الفوم، الخشب، والمواد المركبة.
+`,
+
+    details: {
+      keyFeatures: [
+        {
+          title: "True 5-Axis Simultaneous Head",
+          titleAr: "رأس تشغيل خماسي المحاور متزامن",
+          points: [
+            "C-axis rotation: ±360° continuous",
+            "B-axis (or A-axis) tilting: ±110° to ±135°",
+            "RTCP (Rotated Tool Center Point) function for high-precision 5-axis toolpaths"
+          ],
+          pointsAr: [
+            "دوران محور C بزاوية مستمرة ±360 درجة",
+            "إمالة محور B (أو A) بزاوية ±110 إلى ±135 درجة",
+            "دعم خاصية RTCP لضمان أعلى دقة لمسار أداة القطع في الفراغ"
+          ]
+        },
+        {
+          title: "Extra-Large Working Envelope",
+          titleAr: "مساحة عمل ضخمة للمجسمات الكبيرة",
+          points: [
+            "Standard working sizes: 2000 × 3000 × 1200 mm / 2500 × 4000 × 1500 mm",
+            "High Z-axis travel up to 1500 mm – 2000 mm for tall sculptures & molds",
+            "Heavy-duty stress-relieved tubular steel gantry frame"
+          ],
+          pointsAr: [
+            "مقاسات العمل القياسية: 2000 × 3000 × 1200 مم / 2500 × 4000 × 1500 مم",
+            "ارتفاع محور Z يصل إلى 1500 – 2000 مم للمجسمات والأسطمبات المرتفعة",
+            "هيكل جسر فولاذي ثقيل معالج حرارياً لإزالة الإجهاد ومنع الاهتزاز"
+          ]
+        },
+        {
+          title: "High-Speed 5-Axis Spindle",
+          titleAr: "سبيندل عالي السرعة والقدرة",
+          points: [
+            "9 kW – 12 kW high-frequency liquid/air-cooled 5-axis spindle (HSD / Hiteco style)",
+            "Speed up to 24,000 RPM for rapid foam removal and smooth surface finishing",
+            "Automatic Tool Changer (ATC) with 8 to 12 tool magazine"
+          ],
+          pointsAr: [
+            "سبيندل خماسي المحاور بقدرة 9 إلى 12 كيلو وات (تبريد ماء أو هواء)",
+            "سرعة دوران تصل إلى 24,000 لفة/دقيقة لإزالة الخامة بسرعة وتشطيب ناعم",
+            "مبدل عدد أوتوماتيكي (ATC) بسعة 8 إلى 12 أداة"
+          ]
+        },
+        {
+          title: "Industrial CNC Controller & Servo Drive",
+          titleAr: "نظام تحكم صناعي ومواتير سيرفو",
+          points: [
+            "Advanced 5-axis CNC controller (Syntec / Siemens / OSAI)",
+            "High-precision AC Servo motors with planetary gearboxes",
+            "Japanese/German linear guideways and helical rack & pinion drives"
+          ],
+          pointsAr: [
+            "وحدة تحكم CNC متطورة خماسية المحاور (Syntec / Siemens / OSAI)",
+            "مواتير AC Servo عالية الدقة مع جيربوكس كوكبي (Planetary Gearbox)",
+            "لينير جايد وجريدة مسننة مائلة (Helical Rack) عالية الدقة"
+          ]
+        },
+        {
+          title: "Supported Materials",
+          titleAr: "الخامات التي تعمل عليها الماكينة",
+          points: [
+            "EPS, XPS, EVA, and Polyurethane (PU) modeling foams",
+            "Tooling board & epoxy resin blocks",
+            "Solid wood, MDF, plywood, fiberglass, and aluminum"
+          ],
+          pointsAr: [
+            "فوم EPS و XPS و EVA وفوم البولي يوريثان (PU)",
+            "ألواح النمذجة (Tooling Board) وبلوكات الإيبوكسي",
+            "الخشب الطبيعي، MDF، الكونتر، الفايبر جلاس، والألمنيوم الخفيف"
+          ]
+        }
+      ],
+
+      applications: [
+        {
+          category: "3D Sculpting, Statues & Props",
+          categoryAr: "النحت والتماثيل ومجسمات الديكور",
+          items: ["Large theme park sculptures", "Museum replicas", "Film & theater stage props"],
+          itemsAr: ["تماثيل ومجسمات المدن الترفيهية", "النماذج المتحفية", "ديكورات السينما والمسرح"]
+        },
+        {
+          category: "Marine & Automotive Molds",
+          categoryAr: "قوالب القوارب والسيارات",
+          items: ["Boat & yacht hull plugs", "Automotive styling models", "Aerospace composite molds"],
+          itemsAr: ["قوالب هياكل اليخوت والقوارب", "نماذج تصميم السيارات", "أسطمبات الطيران والمواد المركبة"]
+        },
+        {
+          category: "Architectural & GRC Molds",
+          categoryAr: "القوالب المعمارية وقوالب GRC",
+          items: ["Complex dome & facade molds", "GRC / GRP casting master patterns"],
+          itemsAr: ["قوالب القباب والواجهات المعقدة", "نماذج صب الـ GRC والفايبر جلاس"]
+        },
+        {
+          category: "Foundry & Industrial Patterns",
+          categoryAr: "نماذج السباكة والقوالب الصناعية",
+          items: ["Large sand-casting wood/foam patterns", "Thermoforming molds"],
+          itemsAr: ["نماذج السباكة الرملية الكبيرة", "قوالب التشكيل الحراري"]
+        }
+      ],
+
+      advantages: [
+        "Machines complex undercuts and 360° details in one setup",
+        "Eliminates manual sculpting errors and drastically cuts lead time",
+        "High rapid traverse speed for large-scale blocks",
+        "Versatile multi-material capability (foam, wood, resin, composites)",
+        "Rigid gantry design ensures long-term accuracy"
+      ],
+      advantagesAr: [
+        "تنفيذ التجاويف المعقدة والتفاصيل بزاوية 360 درجة في مرحلة واحدة",
+        "توفير هائل في الوقت وتفادي أخطاء النحت اليدوي",
+        "سرعات حركة عالية للتعامل مع البلوكات الضخمة",
+        "مرونة عالية للعمل على الفوم، الخشب، الريزن، والفايبر جلاس",
+        "تصميم جسر صلب يضمن ثبات الدقة على المدى الطويل"
+      ]
+    },
+
+    TitleTag: "5-Axis CNC Foam Milling Router | Large 3D Sculpting & Mold Making",
+    MetaDescription: "Industrial 5-axis CNC foam router with high Z-axis for 3D sculpting, yacht plugs, automotive models, and GRC mold making.",
+    Keywords: "5 axis CNC foam router, 5 axis milling machine, foam sculpting CNC, mold making CNC",
+    SEOContent: ""
   }
 
 ];
